@@ -1,0 +1,21 @@
+# Build output
+bin/
+obj/
+
+# User-specific files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Config and secrets
+appsettings.Local.json
+appsettings.Development.json
+
+# SQLite or local DB files
+*.db
+*.pdb
+
+# Logs
+*.log
